@@ -11,7 +11,7 @@
 
 def spin_words(sentence):
     new_list = []
-    sentence = sentence.split(" ")
+    sentence = sentence.split()
     for i in sentence :
         if len(i) >= 5 :
             new_list.append(i[::-1])
